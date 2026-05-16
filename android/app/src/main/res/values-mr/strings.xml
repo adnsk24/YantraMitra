@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application Name & General -->
+    <string name="app_name">यंत्रमित्र एआই</string>
+    <string name="app_tagline">कृत्रिम बुद्धिमत्ता आधारित शेतीयंत्र निदान</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_diagnosis">निदान</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_mechanics">जवळच्या मेकॅनिक</string>
+    <string name="nav_tips">दोन ठेव सूचना</string>
+    <string name="nav_emergency">आपत्काल</string>
+    <string name="nav_saved">जतन केलेले उपाय</string>
+    <string name="nav_settings">सेटिंग्ज</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">यंत्रमित्रामध्ये आपले स्वागत आहे</string>
+    <string name="home_subtitle">कृत्रिम बुद्धिमत्ता आधारित शेतीयंत्र निदान</string>
+    <string name="home_search_hint">आपली समस्या वर्णन करा...</string>
+    <string name="home_voice_input">आवाज वापरा</string>
+    <string name="home_text_input">समस्या टाइप करा</string>
+    <string name="home_quick_features">द्रुत वैशिष्ट्य</string>
+    <string name="home_recent_searches">अलीकडील शोध</string>
+    <string name="home_no_recent">कोणते अलीकडील शोध नाहीत</string>
+    <string name="home_smart_suggestions">स्मार्ट सूचना</string>
+    <string name="home_seasonal_tips">ऋतु सूचना</string>
+    <string name="home_emergency">आपत्काल समर्थन</string>
+
+    <!-- Language Selection -->
+    <string name="language_select">भाषा निवडा</string>
+    <string name="language_change">भाषा बदला</string>
+    <string name="language_english">इंग्रजी</string>
+    <string name="language_marathi">मराठी</string>
+    <string name="language_current">सध्याची भाषा</string>
+    <string name="language_changed">भाषा यशस्वीरित्या बदलली</string>
+    <string name="language_selected">निवडलेले</string>
+
+    <!-- Diagnosis -->
+    <string name="diagnosis_enter">समस्या तपशील प्रविष्ट करा</string>
+    <string name="diagnosis_analyze">समस्या विश्लेषण करा</string>
+    <string name="diagnosis_analyzing">विश्लेषण करत आहे...</string>
+    <string name="diagnosis_title">निदान</string>
+    <string name="diagnosis_solution">उपाय</string>
+    <string name="diagnosis_severity">गंभीरता</string>
+    <string name="diagnosis_time">अनुमानित वेळ</string>
+    <string name="diagnosis_diy">DIY दुरुस्त करण्यायोग्य</string>
+    <string name="diagnosis_contact">मेकॅनिकला संपर्क करा</string>
+    <string name="diagnosis_critical">गंभीर</string>
+    <string name="diagnosis_warning">सावधानी</string>
+    <string name="diagnosis_info">माहिती</string>
+
+    <!-- Machinery Parts & Technical Terms -->
+    <string name="part_engine">इंजिन</string>
+    <string name="part_battery">बॅटरी</string>
+    <string name="part_tires">टायर</string>
+    <string name="part_filter">फिल्टर</string>
+    <string name="part_oil">तेल</string>
+    <string name="part_spark">स्पार्क प्लग</string>
+    <string name="part_radiator">रेडिएटर</string>
+    <string name="part_alternator">ऑल्टरनेटर</string>
+    <string name="part_starter">स्टार्टर</string>
+    <string name="part_transmission">ट्रान्समिशन</string>
+    <string name="part_hydraulic">हायड्रॉलिक सिस्टम</string>
+    <string name="part_brake">ब्रेक सिस्टम</string>
+    <string name="part_suspension">निलंबन</string>
+    <string name="part_clutch">क्लच</string>
+    <string name="part_pump">पंप</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">जतन करा</string>
+    <string name="action_delete">हटवा</string>
+    <string name="action_edit">संपादन करा</string>
+    <string name="action_share">शेअर करा</string>
+    <string name="action_call">कॉल करा</string>
+    <string name="action_cancel">रद्द करा</string>
+    <string name="action_ok">ठीक आहे</string>
+    <string name="action_retry">पुन्हा प्रयत्न करा</string>
+    <string name="action_close">बंद करा</string>
+    <string name="action_next">पुढे</string>
+    <string name="action_back">परत</string>
+    <string name="action_done">पूर्ण</string>
+    <string name="action_continue">सुरू ठेवा</string>
+
+    <!-- Error Messages -->
+    <string name="error_no_connection">इंटरनेट कनेक्शन नाही</string>
+    <string name="error_try_again">कृपया पुन्हा प्रयत्न करा</string>
+    <string name="error_title">त्रुटी</string>
+    <string name="error_loading">लोड करण्यात अपयश</string>
+    <string name="error_empty_field">कृपया सर्व क्षेत्र भरा</string>
+
+    <!-- History & Saved -->
+    <string name="history_clear">इतिहास साफ करा</string>
+    <string name="history_confirm">सर्व इतिहास साफ करा?</string>
+    <string name="history_empty">अजून कोणता इतिहास नाही</string>
+    <string name="saved_solution">उपाय जतन करा</string>
+    <string name="saved_success">उपाय जतन केला</string>
+
+    <!-- Mechanics -->
+    <string name="mechanics_nearby">जवळच्या मेकॅनिक</string>
+    <string name="mechanics_distance">अंतर</string>
+    <string name="mechanics_rating">रेटिंग</string>
+    <string name="mechanics_experience">अनुभव</string>
+    <string name="mechanics_years">वर्ष</string>
+    <string name="mechanics_not_found">जवळ कोणते मेकॅनिक मिळाले नाहीत</string>
+
+    <!-- Maintenance Tips -->
+    <string name="tips_maintenance">दोन ठेव सूचना</string>
+    <string name="tips_weekly">साप्ताहिक तपासणी</string>
+    <string name="tips_monthly">मासिक तपासणी</string>
+    <string name="tips_seasonal">ऋतु दोन ठेव</string>
+    <string name="tips_preventive">प्रतिरोधक देखभाल</string>
+
+    <!-- Voice & Speech -->
+    <string name="voice_listening">ऐकत आहे...</string>
+    <string name="voice_processing">ऑडिओ प्रक्रिया करत आहे...</string>
+    <string name="voice_error">आवाज इनपुट प्रक्रिया करू शकले नाही</string>
+    <string name="voice_permission_required">मायक्रोफोन परवानगी आवश्यक आहे</string>
+
+    <!-- Settings & Preferences -->
+    <string name="settings_title">सेटिंग्ज</string>
+    <string name="settings_language">भाषा</string>
+    <string name="settings_notifications">सूचना</string>
+    <string name="settings_about">विषयी</string>
+    <string name="settings_version">आवृत्ती</string>
+
+    <!-- App Permissions -->
+    <string name="permission_location">जवळच्या मेकॅनिकसाठी स्थान परवानगी आवश्यक आहे</string>
+    <string name="permission_microphone">आवाज इनपुटसाठी मायक्रोफोन परवानगी आवश्यक आहे</string>
+    <string name="permission_camera">प्रतिमा विश्लेषणसाठी कॅमेरा परवानगी आवश्यक आहे</string>
+
+    <!-- Emergency -->
+    <string name="emergency_title">आपत्काल समर्थन</string>
+    <string name="emergency_contact">आपत्काल सेवांशी संपर्क करा</string>
+    <string name="emergency_warning">गंभीर समस्या शोधली गेली</string>
+    <string name="emergency_message">तात्काळ कारवाई आवश्यक आहे. तत्काळ मेकॅनिकला संपर्क करा.</string>
+
+    <!-- Data & Loading -->
+    <string name="loading">लोड होत आहे...</string>
+    <string name="loading_database">डेटाबेस लोड होत आहे...</string>
+    <string name="syncing">सिंक होत आहे...</string>
+    <string name="no_data">कोणता डेटा उपलब्ध नाही</string>
+
+    <!-- Offline & Connectivity -->
+    <string name="offline_mode">ऑफलाइन मोड</string>
+    <string name="offline_message">अ‍ॅप ऑफलाइन मोडमध्ये कार्य करत आहे</string>
+    <string name="reconnect">पुन्हा कनेक्ट करा</string>
+    <string name="connected">जोडलेले</string>
+
+    <!-- Success Messages -->
+    <string name="success_saved">बदल यशस्वीरित्या जतन केले</string>
+    <string name="success_deleted">यशस्वीरित्या हटवले</string>
+    <string name="success_shared">यशस्वीरित्या शेअर केले</string>
+
+    <!-- Dialog Messages -->
+    <string name="dialog_confirm">आपण खात्री आहात?</string>
+    <string name="dialog_confirm_delete">ही कारवाई पूर्ववत केली जाऊ शकत नाही</string>
+    <string name="dialog_info">माहिती</string>
+
+    <!-- Time & Duration -->
+    <string name="time_minutes">मिनिटे</string>
+    <string name="time_hours">तास</string>
+    <string name="time_days">दिवस</string>
+    <string name="time_weeks">आठवडे</string>
+    <string name="time_months">महिने</string>
+</resources>

@@ -10,6 +10,7 @@ import '../utils/app_colors.dart';
 import '../utils/app_styles.dart';
 import '../utils/app_animations.dart';
 import '../widgets/voice_input_sheet.dart';
+import '../widgets/language_switch_sheet.dart';
 import 'diagnosis_screen.dart';
 import 'history_screen.dart';
 import 'nearby_mechanics_screen.dart';
@@ -187,6 +188,36 @@ class _HomeScreenState extends State<HomeScreen> with TickerProviderStateMixin {
         ],
       ),
       actions: [
+        // Language Switch Button
+        Padding(
+          padding: const EdgeInsets.only(right: 12),
+          child: Center(
+            child: Material(
+              color: Colors.transparent,
+              child: InkWell(
+                onTap: () => LanguageSwitchSheet.show(context),
+                borderRadius: BorderRadius.circular(10),
+                splashColor: Colors.white.withOpacity(0.2),
+                child: Container(
+                  width: 40,
+                  height: 40,
+                  decoration: BoxDecoration(
+                    color: Colors.white.withOpacity(0.15),
+                    borderRadius: BorderRadius.circular(10),
+                    border: Border.all(color: Colors.white.withOpacity(0.2), width: 1),
+                  ),
+                  child: Center(
+                    child: Text(
+                      isMr ? '🇮🇳' : '🇬🇧',
+                      style: const TextStyle(fontSize: 20),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+        ),
+        // More Options Menu
         Padding(
           padding: const EdgeInsets.only(right: 16),
           child: Center(
